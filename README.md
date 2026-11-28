@@ -1,16 +1,22 @@
-# Hi, I’m Abiha
+<h1 align="center">Abiha Azhar</h1>
 
-I’m an undergraduate exploring how software works close to the hardware. I’m currently writing small MIPS assembly programs and studying how circuits behave. I also enjoy writing documentation that helps someone else understand how a project works.
+<p align="center"><strong>Computer engineering • Low-level programming • Technical documentation</strong></p>
 
-## Selected project work
+I’m interested in what happens between code and hardware. In MIPS, that means following values through registers, memory, and the stack. On team projects, it means making the design decisions clear enough for someone else to follow.
 
-| Project | What I contributed |
+## Selected projects
+
+### Exoplanet classification · Machine learning & Flask
+
+**Documentation lead.** Our team combined dense, convolutional, and recurrent neural networks in an ensemble and demonstrated the classifier through a Flask app. I led the documentation for the project.
+
+### Radiation shielding · Materials research
+
+**Materials research and proposal writing.** I researched how radiation interacts with shielding materials and helped write a proposal for a layered shield that would also harvest energy.
+
+## At the workbench
+
+| Area | What I’m working on |
 | --- | --- |
-| Exoplanet classification | Led documentation for a team that built a Flask app to demonstrate a machine-learning classifier. |
-| Radiation shielding concept | Researched shielding materials and radiation–matter interactions and helped write the team proposal. |
-
-## What I’m practicing
-
-- **MIPS assembly** · Arrays, procedures, the stack, and bitwise operations
-- **Circuit analysis** · Nodal analysis and Thévenin equivalents
-- **Technical writing** · Explaining a project’s design, decisions, and results
+| **MIPS assembly** | Traversing arrays with pointers, using bit masks, and writing procedures that save and restore state on the stack. |
+| **Circuit analysis** | Using nodal analysis and Thévenin equivalents to work out how a load affects a circuit. |
