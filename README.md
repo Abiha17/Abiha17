@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I’m Abiha
 
-<!--
-**Abiha17/Abiha17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an undergraduate exploring how software works close to the hardware. I’m currently writing small MIPS assembly programs and studying how circuits behave. I also enjoy writing documentation that helps someone else understand how a project works.
 
-Here are some ideas to get you started:
+## Selected project work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What I contributed |
+| --- | --- |
+| Exoplanet classification | Led documentation for a team that built a Flask app to demonstrate a machine-learning classifier. |
+| Radiation shielding concept | Researched shielding materials and radiation–matter interactions and helped write the team proposal. |
+
+## What I’m practicing
+
+- **MIPS assembly** · Arrays, procedures, the stack, and bitwise operations
+- **Circuit analysis** · Nodal analysis and Thévenin equivalents
+- **Technical writing** · Explaining a project’s design, decisions, and results
